@@ -1,20 +1,77 @@
 {
   "runtimeTarget": {
-    "name": ".NETCoreApp,Version=v7.0",
+    "name": ".NETCoreApp,Version=v10.0",
     "signature": ""
   },
   "compilationOptions": {},
   "targets": {
-    ".NETCoreApp,Version=v7.0": {
+    ".NETCoreApp,Version=v10.0": {
       "Haskap.DddBase.Application.Contracts/1.0.0": {
+        "dependencies": {
+          "Haskap.DddBase.Application.Dtos": "1.0.0",
+          "Microsoft.Extensions.Localization.Abstractions": "10.0.14"
+        },
         "runtime": {
           "Haskap.DddBase.Application.Contracts.dll": {}
+        }
+      },
+      "Microsoft.Extensions.Localization.Abstractions/10.0.14": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Localization.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1426.52326",
+            "localPath": "Microsoft.Extensions.Localization.Abstractions.dll"
+          }
+        }
+      },
+      "Haskap.DddBase.Application.Dtos/1.0.0": {
+        "dependencies": {
+          "Haskap.DddBase.Domain.Shared": "1.0.0"
+        },
+        "runtime": {
+          "Haskap.DddBase.Application.Dtos.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Haskap.DddBase.Domain.Shared/1.0.0": {
+        "runtime": {
+          "Haskap.DddBase.Domain.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        },
+        "resources": {
+          "en-US/Haskap.DddBase.Domain.Shared.resources.dll": {
+            "locale": "en-US"
+          },
+          "tr-TR/Haskap.DddBase.Domain.Shared.resources.dll": {
+            "locale": "tr-TR"
+          }
         }
       }
     }
   },
   "libraries": {
     "Haskap.DddBase.Application.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.Localization.Abstractions/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JUDYOHB+u3L+NsmefSivlifC07UI7LeYPGUFUGa4OZ+BnT1/Ggg3u9odpeJRPMKCeRb3c/jcpZKD2Ch+vDGqIw==",
+      "path": "microsoft.extensions.localization.abstractions/10.0.14",
+      "hashPath": "microsoft.extensions.localization.abstractions.10.0.14.nupkg.sha512"
+    },
+    "Haskap.DddBase.Application.Dtos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Haskap.DddBase.Domain.Shared/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

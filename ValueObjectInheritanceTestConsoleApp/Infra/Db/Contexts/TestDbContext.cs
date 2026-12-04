@@ -1,13 +1,4 @@
-﻿using Haskap.DddBase.Domain.AuditHistoryLogAggregate;
-using Haskap.DddBase.Domain.Providers;
-using Haskap.DddBase.Infra.Db.Contexts.NpgsqlDbContext;
-using Microsoft.EntityFrameworkCore;
-using ValueObjectInheritanceTestConsoleApp.Domain;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using Microsoft.EntityFrameworkCore;
 using ValueObjectInheritanceTestConsoleApp.Domain;
 
 namespace ValueObjectInheritanceTestConsoleApp.Infra.Db.Contexts;
