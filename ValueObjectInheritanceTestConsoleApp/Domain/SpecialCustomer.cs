@@ -6,8 +6,8 @@ public class SpecialCustomer : Entity<Guid>
 {
     public string Name { get; set; }
 
-    private List<DocumentContainer> _documentContainers = new();
-    public IReadOnlyCollection<Document> Documents =>
+    private List<DocumentContainer> _documentContainers = [];
+    public IReadOnlyList<Document> Documents =>
         _documentContainers
         .Select(x => x.Document)
         .ToList()

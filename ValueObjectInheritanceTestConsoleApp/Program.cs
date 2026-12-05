@@ -1,10 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
-using Microsoft.EntityFrameworkCore;
-using ValueObjectInheritanceTestConsoleApp;
 using ValueObjectInheritanceTestConsoleApp.Domain;
-using System.Collections;
-using System.Dynamic;
-using System.Security.Cryptography;
 using ValueObjectInheritanceTestConsoleApp.Infra.Db.Contexts;
 
 Console.WriteLine("Hello, World!");
